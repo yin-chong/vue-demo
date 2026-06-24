@@ -41,7 +41,7 @@
     "weixin-js-sdk": "^1.6.0"
   },
   "devDependencies": {
-    "@babel/core": "7.5.0",
+    "@babel/core": "7.29.6",
     "@babel/plugin-syntax-dynamic-import": "^7.2.0",
     "@babel/preset-stage-2": "^7.0.0-beta.54",
     "@vue-materials/basic-container": "^1.0.0",
